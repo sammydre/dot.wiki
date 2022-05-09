@@ -1,1 +1,1 @@
-Welcome to the dot wiki!
+Welcome to the dotdotdot wiki!
